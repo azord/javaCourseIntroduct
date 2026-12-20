@@ -23,11 +23,17 @@ public class Main {
             if (firstIndex == n + 1 && names.get(i).equals(target)) {
                 firstIndex = i;
             }
+
+
             if (i > lastIndex && names.get(i).equals(target)) {
                 lastIndex = i;
             }
         }
 
-        System.out.println(firstIndex + " " + lastIndex);
+        if (firstIndex == n +1 && lastIndex == -1) {
+            System.out.println("Not found");
+        } else {
+            System.out.println(firstIndex + " " + lastIndex);
+        }
     }
 }
