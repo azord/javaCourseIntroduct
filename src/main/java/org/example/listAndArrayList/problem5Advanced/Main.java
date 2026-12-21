@@ -26,6 +26,7 @@ public class Main {
 
         String target = sc.next();
         List<Integer> targetNamesIndexes = new ArrayList<>();
+        //[Ali, Dana, Ali, Amir, Ali] target - Ali
 
         for (int i = 0; i < n; i++) {
             if (names.get(i).equals(target)) {
