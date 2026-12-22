@@ -16,6 +16,10 @@ public class Main {
             names.add(name);
         }
 
+        if (names.size() == 0) {
+            System.out.println("EMPTY");
+        }
+
         names.sort((p1, p2) -> Integer.compare(p2.length(), p1.length()));//descending order
         names.sort((p1, p2) -> Integer.compare(p1.length(), p2.length()));//ascending order
 
